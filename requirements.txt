@@ -14,3 +14,4 @@ lightgbm
 # For background jobs
 redis==5.0.1
 rq==1.16.2
+gunicorn==22.0.0
